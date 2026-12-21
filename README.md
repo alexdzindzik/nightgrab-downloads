@@ -2,7 +2,7 @@
 
 Cole o link e o NightGrab pega pra você. Baixe vídeo e áudio do YouTube, do X e de
 outros sites, no Windows e no Android. No Android, baixa também fotos de posts
-(Instagram, X, TikTok, Reddit e Pinterest).
+(Instagram, X, TikTok, Reddit, Pinterest, Bluesky, Imgur e outros, sem login).
 
 Este repositório só tem os arquivos para instalar. O código do NightGrab não é público.
 Página do app: https://alexdzindzik.github.io/nightgrab-vitrine/
